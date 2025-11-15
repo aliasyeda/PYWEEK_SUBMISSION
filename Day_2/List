@@ -1,0 +1,20 @@
+
+fruits = ["apple", "banana", "mango"]
+
+
+print(fruits[0])
+print(fruits[-1])
+
+
+print(fruits[0:2])
+
+
+fruits.append("orange")
+fruits.extend(["grapes", "kiwi"])
+print(fruits)
+
+
+fruits.pop()          
+fruits.remove("banana")
+fruits.sort()
+print(fruits)

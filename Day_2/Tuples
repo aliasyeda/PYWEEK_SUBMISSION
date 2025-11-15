@@ -1,0 +1,16 @@
+# Tuples – creation, immutability, indexing, slicing, tuple unpacking
+
+person = ("John", 25, "Engineer")
+
+
+print(person[0])
+print(person[2])
+
+
+print(person[0:2])
+
+
+name, age, job = person
+print(name, age, job)
+
+

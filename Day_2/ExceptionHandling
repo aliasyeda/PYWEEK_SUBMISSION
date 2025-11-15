@@ -1,0 +1,19 @@
+
+try:
+    num = int(input("Enter a number: "))
+    print("Number:", num)
+except ValueError:
+    print("Invalid number!")
+
+
+try:
+    with open("unknown.txt", "r") as f:
+        print(f.read())
+except FileNotFoundError:
+    print("File not found!")
+
+
+try:
+    print(5 + "hello")  
+except TypeError:
+    print("Type mismatch error!")

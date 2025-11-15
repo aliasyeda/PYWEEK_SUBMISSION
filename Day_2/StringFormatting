@@ -1,0 +1,23 @@
+# String Formatting, Slicing, Concatenation, f-string, format(), len()
+
+text = "Hello Python Bootcamp"
+
+
+print(text[0:5])      
+print(text[-7:])      
+
+
+greeting = "Hello"
+name = "John"
+message = greeting + " " + name
+print(message)
+
+
+age = 20
+print(f"My name is {name} and I am {age} years old.")
+
+
+print("My name is {} and I am {} years old.".format(name, age))
+
+
+print("Length of text:", len(text))

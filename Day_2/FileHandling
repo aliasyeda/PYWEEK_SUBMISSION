@@ -1,0 +1,15 @@
+
+
+with open("sample.txt", "w") as file:
+    file.write("Hello, this is a sample file.\n")
+    file.write("Python file handling lesson.\n")
+
+
+with open("sample.txt", "r") as file:
+    data = file.read()
+    print(data)
+
+
+with open("sample.txt", "r") as file:
+    for line in file:
+        print("Line:", line.strip())

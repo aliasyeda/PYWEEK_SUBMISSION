@@ -1,0 +1,43 @@
+# Contact Management Project
+
+contacts = []
+
+while True:
+    print("\n--- Contact Management ---")
+    print("1. Add Contact")
+    print("2. View Contacts")
+    print("3. Exit")
+
+    choice = input("Select an option: ")
+
+    if choice == "1":
+        name = input("Enter name: ")
+        number = input("Enter phone number: ")
+
+        contact = (name, number)    
+        contacts.append(contact)
+
+        
+        with open("contacts.txt", "a") as file:
+            file.write(f"{name},{number}\n")
+
+        print("Contact added!")
+
+    elif choice == "2":
+        print("\n--- All Contacts ---")
+
+        
+        try:
+            with open("contacts.txt", "r") as file:
+                for line in file:
+                    n, num = line.strip().split(",")
+                    print("Name:", n, "| Number:", num)
+        except FileNotFoundError:
+            print("No contacts saved yet!")
+
+    elif choice == "3":
+        print("Exiting...")
+        break
+
+    else:
+        print("Invalid choice!")
